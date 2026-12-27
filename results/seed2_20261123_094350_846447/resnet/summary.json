@@ -1,0 +1,73 @@
+{
+  "model": "resnet",
+  "seed": 2,
+  "completed_epochs": 100,
+  "best_epoch": 10,
+  "best_validation_loss": 0.48564484100871613,
+  "last_validation_loss": 1.2265017129050362,
+  "training_seconds": 2105.4382352,
+  "train": {
+    "loss": 0.34424637928463164,
+    "accuracy": 0.8502063492063492,
+    "precision": 0.8569638270930001,
+    "recall": 0.8502063492063492,
+    "f1": 0.8497442951664199,
+    "qam_all_accuracy": 0.7856666666666666,
+    "QAM16_all_recall": 0.8611428571428571,
+    "QAM64_all_recall": 0.7101904761904761,
+    "qam_snr10_accuracy": 0.8385714285714285,
+    "QAM16_snr10_recall": 0.9085714285714286,
+    "QAM64_snr10_recall": 0.7685714285714286,
+    "qam_high_accuracy": 0.8484285714285714,
+    "QAM16_high_recall": 0.9145714285714286,
+    "QAM64_high_recall": 0.7822857142857143
+  },
+  "validation": {
+    "loss": 0.48564484100871613,
+    "accuracy": 0.7852777777777777,
+    "precision": 0.7922001817550538,
+    "recall": 0.7852777777777779,
+    "f1": 0.7846908196845798,
+    "qam_all_accuracy": 0.6963333333333334,
+    "QAM16_all_recall": 0.7693333333333333,
+    "QAM64_all_recall": 0.6233333333333333,
+    "qam_snr10_accuracy": 0.7725,
+    "QAM16_snr10_recall": 0.835,
+    "QAM64_snr10_recall": 0.71,
+    "qam_high_accuracy": 0.786,
+    "QAM16_high_recall": 0.863,
+    "QAM64_high_recall": 0.709
+  },
+  "test": {
+    "loss": 0.4832953939437866,
+    "accuracy": 0.788,
+    "precision": 0.7928517456171384,
+    "recall": 0.7879999999999999,
+    "f1": 0.7872613945195189,
+    "qam_all_accuracy": 0.696,
+    "QAM16_all_recall": 0.7553333333333333,
+    "QAM64_all_recall": 0.6366666666666667,
+    "qam_snr10_accuracy": 0.765,
+    "QAM16_snr10_recall": 0.77,
+    "QAM64_snr10_recall": 0.76,
+    "qam_high_accuracy": 0.769,
+    "QAM16_high_recall": 0.828,
+    "QAM64_high_recall": 0.71
+  },
+  "train_validation_gap": 0.06492857142857145,
+  "cost": {
+    "parameters": 3847430,
+    "dense_flops": 43636736,
+    "inference_ms": 5.730952453613281,
+    "inference_group_means_ms": [
+      7.045631917317708,
+      6.8376917521158855,
+      5.730952453613281,
+      4.321006774902344,
+      5.515981038411458,
+      7.0329345703125,
+      4.525295003255208
+    ],
+    "gpu_training_peak_mb": 110.56384
+  }
+}

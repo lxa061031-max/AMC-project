@@ -1,0 +1,15 @@
+{
+  "scope": "all",
+  "training_seed": 2,
+  "test_samples": 9000,
+  "style": "violin",
+  "observed_accuracy_percent": {
+    "cnn": 72.88888888888889,
+    "cnn_lstm": 80.95555555555556,
+    "resnet": 78.8,
+    "proposed": 81.42222222222222
+  },
+  "resampling": "paired class-by-SNR stratified bootstrap of fixed test predictions",
+  "resamples": 1000,
+  "limitation": "Conditional on this fitted model, split and observed test set; not a multi-seed experiment. Correlated signal windows limit an IID sampling interpretation."
+}

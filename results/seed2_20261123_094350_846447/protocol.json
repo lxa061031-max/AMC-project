@@ -1,0 +1,63 @@
+{
+  "experiment": "standalone_seed2_v1",
+  "config": {
+    "dataset": "C:\\Users\\ASUS\\Downloads\\aa\\aa\\data\\RML2016.10b_paper6.mat",
+    "seed": 2,
+    "split_seed": 2,
+    "epochs": 100,
+    "batch_size": 64,
+    "learning_rate": 0.001,
+    "scheduler_patience": 5,
+    "scheduler_factor": 0.1,
+    "minimum_lr": 1e-06,
+    "train_eval_every": 5,
+    "num_workers": 0
+  },
+  "models": [
+    "cnn",
+    "cnn_lstm",
+    "resnet",
+    "proposed",
+    "no_se",
+    "pool_mlp"
+  ],
+  "classes": [
+    "BPSK",
+    "QPSK",
+    "8PSK",
+    "QAM16",
+    "QAM64",
+    "CPFSK"
+  ],
+  "normalization": "per-example complex RMS; no DC subtraction",
+  "split": "class-by-SNR stratified 70/20/10",
+  "extra_noise_probability": 0,
+  "optimizer": "Adam, weight_decay=0",
+  "early_stopping": false,
+  "selection": "minimum validation loss, improvement > 1e-6; no test-based selection",
+  "dataset_sha256": "255bbbeb6cdcacd57b46af411412c76dbd0ab4cb93df99120979fd485153aa82",
+  "environment": {
+    "python": "3.11.4",
+    "torch": "2.0.1+cu118",
+    "numpy": "1.24.3",
+    "scipy": "1.12.0",
+    "sklearn": "1.3.0",
+    "device": "cuda",
+    "device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+    "cuda": "11.8",
+    "cpu_threads": 8,
+    "cudnn": 8700,
+    "cudnn_tf32": true,
+    "matmul_tf32": false
+  },
+  "code_signature": "0860a5adba8187326762f2f74fbbbba99d3c311ca5fd8a9824140bf4a9f2ae0d",
+  "source_sha256": "0a58015546bcae619d54b559e2541da71bd5fc9ddc6c98704c921319186ac646",
+  "measurement": {
+    "Params (M)": "trainable parameters / 1e6",
+    "FLOPs (G)": "estimated dense Conv1d/Conv2d/Linear/LSTM FLOPs per [1,2,128], 2 FLOPs/MAC; excludes BN, pooling, activations, biases, residual additions and SE elementwise scaling",
+    "Inference Time (ms)": "FP32, batch=1, eval/inference mode, no data transfer; 30 warmups; median of 7 groups x 30 forwards; CUDA event timing on GPU, perf_counter on CPU",
+    "GPU Memory (MB)": "peak PyTorch allocated training tensor memory, batch=64, FP32; decimal MB=1e6 bytes; not nvidia-smi/context/reserved memory; blank on CPU",
+    "classification": "Accuracy/Precision/Recall in percent; Precision/Recall/F1 macro over six classes, zero_division=0; F1 in [0,1]",
+    "plot": "Actual test accuracy; optional violin density is conditional stratified test bootstrap, not repeated training."
+  }
+}

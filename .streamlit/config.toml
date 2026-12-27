@@ -1,0 +1,16 @@
+[theme]
+base = "light"
+primaryColor = "#175E55"
+backgroundColor = "#FBFCFA"
+secondaryBackgroundColor = "#EFF4F0"
+textColor = "#162C2D"
+headingFont = "sans-serif"
+baseRadius = "medium"
+showWidgetBorder = true
+chartCategoricalColors = ["#14685E", "#AB6329", "#5462A2", "#9F4963", "#3C7189", "#777F42"]
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false

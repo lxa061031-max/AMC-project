@@ -1,0 +1,157 @@
+{
+  "experiment": "factorial_ablation_v1",
+  "source_run": "G:\\改进型卷积神经网络代码解读\\final_seed2_comparison\\results\\seed2_20261123_094350_846447",
+  "original_protocol": {
+    "experiment": "standalone_seed2_v1",
+    "config": {
+      "dataset": "C:\\Users\\ASUS\\Downloads\\aa\\aa\\data\\RML2016.10b_paper6.mat",
+      "seed": 2,
+      "split_seed": 2,
+      "epochs": 100,
+      "batch_size": 64,
+      "learning_rate": 0.001,
+      "scheduler_patience": 5,
+      "scheduler_factor": 0.1,
+      "minimum_lr": 1e-06,
+      "train_eval_every": 5,
+      "num_workers": 0
+    },
+    "models": [
+      "cnn",
+      "cnn_lstm",
+      "resnet",
+      "proposed",
+      "no_se",
+      "pool_mlp"
+    ],
+    "classes": [
+      "BPSK",
+      "QPSK",
+      "8PSK",
+      "QAM16",
+      "QAM64",
+      "CPFSK"
+    ],
+    "normalization": "per-example complex RMS; no DC subtraction",
+    "split": "class-by-SNR stratified 70/20/10",
+    "extra_noise_probability": 0,
+    "optimizer": "Adam, weight_decay=0",
+    "early_stopping": false,
+    "selection": "minimum validation loss, improvement > 1e-6; no test-based selection",
+    "dataset_sha256": "255bbbeb6cdcacd57b46af411412c76dbd0ab4cb93df99120979fd485153aa82",
+    "environment": {
+      "python": "3.11.4",
+      "torch": "2.0.1+cu118",
+      "numpy": "1.24.3",
+      "scipy": "1.12.0",
+      "sklearn": "1.3.0",
+      "device": "cuda",
+      "device_name": "NVIDIA GeForce RTX 4050 Laptop GPU",
+      "cuda": "11.8",
+      "cpu_threads": 8,
+      "cudnn": 8700,
+      "cudnn_tf32": true,
+      "matmul_tf32": false
+    },
+    "code_signature": "0860a5adba8187326762f2f74fbbbba99d3c311ca5fd8a9824140bf4a9f2ae0d",
+    "source_sha256": "0a58015546bcae619d54b559e2541da71bd5fc9ddc6c98704c921319186ac646",
+    "measurement": {
+      "Params (M)": "trainable parameters / 1e6",
+      "FLOPs (G)": "estimated dense Conv1d/Conv2d/Linear/LSTM FLOPs per [1,2,128], 2 FLOPs/MAC; excludes BN, pooling, activations, biases, residual additions and SE elementwise scaling",
+      "Inference Time (ms)": "FP32, batch=1, eval/inference mode, no data transfer; 30 warmups; median of 7 groups x 30 forwards; CUDA event timing on GPU, perf_counter on CPU",
+      "GPU Memory (MB)": "peak PyTorch allocated training tensor memory, batch=64, FP32; decimal MB=1e6 bytes; not nvidia-smi/context/reserved memory; blank on CPU",
+      "classification": "Accuracy/Precision/Recall in percent; Precision/Recall/F1 macro over six classes, zero_division=0; F1 in [0,1]",
+      "plot": "Actual test accuracy; optional violin density is conditional stratified test bootstrap, not repeated training."
+    }
+  },
+  "code_signature": "a0723309ec633e8def73d247b82f6cf2f6abc382ca3dc5e2ce27a78410efaff5",
+  "variant_bits_in_order": [
+    "Multiscale temporal kernel",
+    "SE",
+    "LSTM"
+  ],
+  "variants": {
+    "m000": [
+      0,
+      0,
+      0
+    ],
+    "m001": [
+      0,
+      0,
+      1
+    ],
+    "m010": [
+      0,
+      1,
+      0
+    ],
+    "m011": [
+      0,
+      1,
+      1
+    ],
+    "m100": [
+      1,
+      0,
+      0
+    ],
+    "m101": [
+      1,
+      0,
+      1
+    ],
+    "m110": [
+      1,
+      1,
+      0
+    ],
+    "m111": [
+      1,
+      1,
+      1
+    ]
+  },
+  "kernels_when_off": [
+    [
+      3,
+      3
+    ],
+    [
+      3,
+      1
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "kernels_when_on": [
+    [
+      3,
+      3
+    ],
+    [
+      5,
+      1
+    ],
+    [
+      3,
+      1
+    ]
+  ],
+  "reused_results": {
+    "m101": "no_se",
+    "m110": "pool_mlp",
+    "m111": "proposed"
+  },
+  "split_sha256": "0da5449ea58be9b243a709e0b35c05a4b71cfd7f8135bcbdf3e7271f0bc1a4ae",
+  "reused_artifacts_sha256": {
+    "no_se/summary.json": "6039bafdb96ec4fce5a764a17a2a08595e09e57bb702f155c01e4900f3fb3560",
+    "no_se/test_predictions.npz": "a5424d4e6b95ad0f4c297cbaa4f826f64d5875798ed24e58e8de9653189c9554",
+    "pool_mlp/summary.json": "3e80e382e2d0bc0edbdcc16852d2caa96e9dedc098f3c4638ab9809734e7e701",
+    "pool_mlp/test_predictions.npz": "ea2b4937a1d4c3a6006c01e5372cbb6303f8dc87426487787f96ef0f40e805c2",
+    "proposed/summary.json": "f685f3bd639802be61a3e57cd0e8cc421d21ea3dbc46b9058b218a45e24bfe4b",
+    "proposed/test_predictions.npz": "d138d905ebefd1cbd5fe2adab45441a13f473625dab415b81a82c3588a2d0183"
+  }
+}

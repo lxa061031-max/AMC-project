@@ -1,0 +1,73 @@
+{
+  "model": "cnn",
+  "seed": 2,
+  "completed_epochs": 100,
+  "best_epoch": 15,
+  "best_validation_loss": 0.529070026450687,
+  "last_validation_loss": 0.567199916044871,
+  "training_seconds": 526.7983356,
+  "train": {
+    "loss": 0.475574657031468,
+    "accuracy": 0.7488571428571429,
+    "precision": 0.7544305508382948,
+    "recall": 0.7488571428571428,
+    "f1": 0.7340868528403072,
+    "qam_all_accuracy": 0.529,
+    "QAM16_all_recall": 0.23123809523809524,
+    "QAM64_all_recall": 0.8267619047619048,
+    "qam_snr10_accuracy": 0.5307142857142857,
+    "QAM16_snr10_recall": 0.12285714285714286,
+    "QAM64_snr10_recall": 0.9385714285714286,
+    "qam_high_accuracy": 0.53,
+    "QAM16_high_recall": 0.12285714285714286,
+    "QAM64_high_recall": 0.9371428571428572
+  },
+  "validation": {
+    "loss": 0.529070026450687,
+    "accuracy": 0.7265555555555555,
+    "precision": 0.7287074987748694,
+    "recall": 0.7265555555555556,
+    "f1": 0.7112429555444656,
+    "qam_all_accuracy": 0.5171666666666667,
+    "QAM16_all_recall": 0.21566666666666667,
+    "QAM64_all_recall": 0.8186666666666667,
+    "qam_snr10_accuracy": 0.4875,
+    "QAM16_snr10_recall": 0.08,
+    "QAM64_snr10_recall": 0.895,
+    "qam_high_accuracy": 0.511,
+    "QAM16_high_recall": 0.099,
+    "QAM64_high_recall": 0.923
+  },
+  "test": {
+    "loss": 0.5230327813890245,
+    "accuracy": 0.7288888888888889,
+    "precision": 0.7319644320351418,
+    "recall": 0.7288888888888888,
+    "f1": 0.7133259393819354,
+    "qam_all_accuracy": 0.522,
+    "QAM16_all_recall": 0.21933333333333332,
+    "QAM64_all_recall": 0.8246666666666667,
+    "qam_snr10_accuracy": 0.535,
+    "QAM16_snr10_recall": 0.13,
+    "QAM64_snr10_recall": 0.94,
+    "qam_high_accuracy": 0.53,
+    "QAM16_high_recall": 0.114,
+    "QAM64_high_recall": 0.946
+  },
+  "train_validation_gap": 0.022301587301587378,
+  "cost": {
+    "parameters": 174726,
+    "dense_flops": 11830784,
+    "inference_ms": 0.7511381149291992,
+    "inference_group_means_ms": [
+      0.7511381149291992,
+      0.7473141352335612,
+      0.7748266855875651,
+      0.8011775970458984,
+      0.7676928202311198,
+      0.70294189453125,
+      0.6876160303751627
+    ],
+    "gpu_training_peak_mb": 42.421248
+  }
+}

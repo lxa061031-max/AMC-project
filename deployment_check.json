@@ -1,0 +1,12 @@
+{
+  "validation": "Local Streamlit AppTest on existing environment; no server or training started",
+  "passed_views": [
+    "overview",
+    "在线推理",
+    "结构与消融",
+    "3D 模型动画",
+    "3D SE 注意力",
+    "3D LSTM"
+  ],
+  "cloud_deployment_tested": false
+}

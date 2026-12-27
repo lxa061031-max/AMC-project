@@ -1,0 +1,38 @@
+{
+  "shape": [
+    90000,
+    2,
+    128
+  ],
+  "class_counts": {
+    "BPSK": 15000,
+    "QPSK": 15000,
+    "8PSK": 15000,
+    "QAM16": 15000,
+    "QAM64": 15000,
+    "CPFSK": 15000
+  },
+  "SNR_values": [
+    -10,
+    -8,
+    -6,
+    -4,
+    -2,
+    0,
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18
+  ],
+  "split_sizes": [
+    63000,
+    18000,
+    9000
+  ],
+  "training_scope": "all SNR values; 10 dB reports filter the fixed test subset only"
+}
